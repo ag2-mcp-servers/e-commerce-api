@@ -1,0 +1,24 @@
+{
+  "server": {
+    "url": "https://api.demo-ecommerce.com/v1"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "scheme": "bearer"
+    },
+    "type": "http",
+    "value": "BEARER_TOKEN"
+  }
+],
+  "operations": [
+  {
+    "description": "Get current user\u0027s cart",
+    "name": "get_cart"
+  },
+  {
+    "description": "Add item to cart",
+    "name": "post_cart_items"
+  }
+]
+}

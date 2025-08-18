@@ -1,0 +1,24 @@
+{
+  "server": {
+    "url": "https://api.demo-ecommerce.com/v1"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "scheme": "bearer"
+    },
+    "type": "http",
+    "value": "BEARER_TOKEN"
+  }
+],
+  "operations": [
+  {
+    "description": "Get your saved addresses",
+    "name": "get_addresses"
+  },
+  {
+    "description": "Add a new address",
+    "name": "post_addresses"
+  }
+]
+}

@@ -1,0 +1,24 @@
+{
+  "server": {
+    "url": "https://api.demo-ecommerce.com/v1"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "scheme": "bearer"
+    },
+    "type": "http",
+    "value": "BEARER_TOKEN"
+  }
+],
+  "operations": [
+  {
+    "description": "List all products with filters",
+    "name": "get_products"
+  },
+  {
+    "description": "Get product details by ID",
+    "name": "get_products__id"
+  }
+]
+}

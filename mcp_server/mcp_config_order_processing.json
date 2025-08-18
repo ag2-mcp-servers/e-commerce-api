@@ -1,0 +1,28 @@
+{
+  "server": {
+    "url": "https://api.demo-ecommerce.com/v1"
+  },
+  "authentication": [
+  {
+    "schema_parameters": {
+      "scheme": "bearer"
+    },
+    "type": "http",
+    "value": "BEARER_TOKEN"
+  }
+],
+  "operations": [
+  {
+    "description": "Checkout and place order",
+    "name": "post_checkout"
+  },
+  {
+    "description": "List your past orders",
+    "name": "get_orders"
+  },
+  {
+    "description": "Get order details",
+    "name": "get_orders__order_id"
+  }
+]
+}
